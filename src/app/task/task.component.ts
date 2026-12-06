@@ -14,6 +14,7 @@ export class TaskComponent implements OnInit {
   incrementCount() {
     this.count++;
   }
+  re
   getTaskData() {
     return this.taskService.getTasks().subscribe((data) => {
       this.listTasks=data;
