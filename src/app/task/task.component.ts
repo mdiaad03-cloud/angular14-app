@@ -10,11 +10,9 @@ export class TaskComponent implements OnInit {
   count: number = 0;
   listTasks={};
   constructor(private taskService: TaskService) {}
-
   incrementCount() {
     this.count++;
   }
-  
   getTaskData() {
     return this.taskService.getTasks().subscribe((data) => {
       this.listTasks=data;
